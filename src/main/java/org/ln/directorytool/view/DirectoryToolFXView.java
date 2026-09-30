@@ -163,7 +163,6 @@ public class DirectoryToolFXView extends BorderPane {
                 if (event.getClickCount() == 2 &&
                     !row.isEmpty() &&
                     event.getButton() == MouseButton.PRIMARY) {
-
                     controller.openSelectedDir();
                 }
             });
@@ -182,11 +181,9 @@ public class DirectoryToolFXView extends BorderPane {
 		MenuItem rename = new MenuItem("Rename Current Dir");
 		MenuItem move = new MenuItem("Move Files To...");
 		MenuItem delete = new MenuItem("Delete Directory");
-		//MenuItem deleteIntermediate = new MenuItem("Delete Intermediate Directory");
 		MenuItem reorder = new MenuItem("Reorder Directory...");
 
 		menu.getItems().addAll(add, open, openTerminal, rename, move, delete,  reorder);
-
 		table.setContextMenu(menu);
 		
 		add.setOnAction(e -> 				controller.addNewDir());
