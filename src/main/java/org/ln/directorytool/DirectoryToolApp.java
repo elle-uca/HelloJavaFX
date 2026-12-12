@@ -28,9 +28,6 @@ public class DirectoryToolApp extends Application{
 
         hostServices = getHostServices();
         Scene scene = new Scene(view, 900, 600);
-//        scene.getStylesheets().add(
-//            getClass().getResource("/flat-light.css").toExternalForm()
-//        );
 
         stage.setTitle("CrocodileFX");
         stage.setScene(scene);
