@@ -25,13 +25,11 @@ public class DirectoryToolApp extends Application{
 	        splash.close();
 		
         DirectoryToolFXView view = new DirectoryToolFXView(stage);
-
         hostServices = getHostServices();
         Scene scene = new Scene(view, 900, 600);
         stage.setTitle("CrocodileFX");
         stage.setScene(scene);
         stage.show();
-        
 	    });
 
 	    Thread t = new Thread(task, "startup-task");
