@@ -41,7 +41,6 @@ public class DirectoryStatsService {
         DirStats stats = new DirStats();
 
         Files.walk(root).forEach(p -> {
-            // Skip counting the root directory itself
             if (p.equals(root)) return;
 
             if (Files.isDirectory(p)) {
